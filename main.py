@@ -24,12 +24,7 @@ messages = [
 
 response = client.chat.completions.create(
     model="openrouter/free",
-    messages=[
-        {
-            "role": "user",
-            "content": "Why is Boot.dev such a great place to learn backend development? Use one paragraph maximum."
-        }
-    ]
+    messages=messages,
 )
 
 if response.usage is None:
